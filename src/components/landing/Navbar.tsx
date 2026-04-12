@@ -2,14 +2,15 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logo from "@/assets/logo.jpg";
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     <nav className="flex items-center justify-between px-6 lg:px-8 py-5 max-w-7xl mx-auto">
-      <Link to="/" className="text-2xl font-bold text-primary">
-        🏘️ NeighborDrop
+      <Link to="/" className="flex items-center gap-2">
+        <img src={logo} alt="NeighborDrop" className="h-9 w-auto" />
       </Link>
 
       {/* Desktop */}
