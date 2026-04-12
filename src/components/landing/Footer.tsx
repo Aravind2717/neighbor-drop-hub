@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
+import logo from "@/assets/logo.jpg";
 
 const Footer = () => (
-  <footer className="bg-foreground text-background py-16">
+  <footer className="bg-[hsl(220,15%,93%)] text-foreground py-16">
     <div className="max-w-7xl mx-auto px-6 lg:px-8">
       <div className="grid md:grid-cols-4 gap-8">
         <div>
-          <h3 className="text-xl font-bold mb-4">🏘️ NeighborDrop</h3>
-          <p className="text-sm opacity-70">Launch your neighborhood delivery network in minutes.</p>
+          <img src={logo} alt="NeighborDrop" className="h-10 w-auto mb-3" />
+          <p className="text-sm text-muted-foreground">Launch your neighborhood delivery network in minutes.</p>
         </div>
         <div>
           <h4 className="font-semibold mb-3">Product</h4>
