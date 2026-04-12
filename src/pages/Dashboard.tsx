@@ -1,7 +1,6 @@
 import { Link, useParams, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { BarChart3, Home, LogOut, Package, Store, Users, Bike, ShoppingCart, DollarSign, TrendingUp, Clock } from "lucide-react";
-import logo from "@/assets/logo.jpg";
+import { BarChart3, Home, LogOut, Package, Store, Users, Bike, ShoppingCart, DollarSign, TrendingUp, Clock, CheckCircle } from "lucide-react";
 
 const StatCard = ({ label, value, icon: Icon, trend }: { label: string; value: string; icon: any; trend?: string }) => (
   <div className="bg-card rounded-2xl border p-6 shadow-sm">
@@ -31,6 +30,7 @@ const OrderRow = ({ id, customer, shop, status, amount }: { id: string; customer
   </div>
 );
 
+/* ─── Admin ─── */
 const AdminDashboard = () => (
   <div className="space-y-8">
     <div>
@@ -53,6 +53,7 @@ const AdminDashboard = () => (
   </div>
 );
 
+/* ─── Shop ─── */
 const ShopDashboard = () => (
   <div className="space-y-8">
     <div>
@@ -84,6 +85,7 @@ const ShopDashboard = () => (
   </div>
 );
 
+/* ─── Rider ─── */
 const RiderDashboard = () => (
   <div className="space-y-8">
     <div>
@@ -120,6 +122,7 @@ const RiderDashboard = () => (
   </div>
 );
 
+/* ─── Customer ─── */
 const CustomerDashboard = () => (
   <div className="space-y-8">
     <div>
@@ -196,31 +199,28 @@ const Dashboard = () => {
 
   return (
     <div className="min-h-screen bg-muted/30 flex">
+      {/* Sidebar */}
       <aside className="hidden md:flex w-64 flex-col bg-card border-r p-6">
-        <Link to="/" className="flex items-center gap-2 mb-8">
-          <img src={logo} alt="NeighborDrop" className="h-8 w-8 rounded-lg object-cover" />
-          <span className="text-lg font-bold text-foreground">NeighborDrop</span>
-        </Link>
+        <Link to="/" className="text-xl font-bold text-primary mb-8">🏘️ NeighborDrop</Link>
         <nav className="flex-1 space-y-1">
           {config.nav.map((item) => (
-            <button key={item.label} className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium text-muted-foreground hover:bg-accent/10 hover:text-foreground transition">
+            <button key={item.label} className="flex items-center gap-3 w-full px-3 py-2.5 rounded-lg text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground transition">
               <item.icon className="h-4 w-4" />
               {item.label}
             </button>
           ))}
         </nav>
-        <button onClick={() => navigate("/")} className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-muted-foreground hover:bg-accent/10 transition">
+        <button onClick={() => navigate("/")} className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-muted-foreground hover:bg-accent transition">
           <LogOut className="h-4 w-4" />
           Log Out
         </button>
       </aside>
 
+      {/* Main */}
       <main className="flex-1 p-6 lg:p-8 overflow-auto">
+        {/* Mobile header */}
         <div className="md:hidden flex items-center justify-between mb-6">
-          <Link to="/" className="flex items-center gap-2">
-            <img src={logo} alt="NeighborDrop" className="h-7 w-7 rounded-lg object-cover" />
-            <span className="text-lg font-bold text-foreground">NeighborDrop</span>
-          </Link>
+          <Link to="/" className="text-lg font-bold text-primary">🏘️ NeighborDrop</Link>
           <span className="text-xs px-3 py-1 bg-secondary text-secondary-foreground rounded-full font-medium">{config.label}</span>
         </div>
         {dashboards[role || "customer"]}
