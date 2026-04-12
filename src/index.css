@@ -6,44 +6,44 @@
 
 @layer base {
   :root {
-    --background: 30 50% 98%;
-    --foreground: 0 0% 10%;
+    --background: 220 20% 97%;
+    --foreground: 230 25% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 0 0% 10%;
+    --card-foreground: 230 25% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 10%;
+    --popover-foreground: 230 25% 12%;
 
-    --primary: 21 90% 48%;
+    --primary: 270 60% 55%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 30 80% 90%;
-    --secondary-foreground: 21 90% 30%;
+    --secondary: 270 40% 93%;
+    --secondary-foreground: 270 50% 35%;
 
-    --muted: 30 20% 94%;
-    --muted-foreground: 0 0% 45%;
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 10% 46%;
 
-    --accent: 30 80% 90%;
-    --accent-foreground: 21 90% 30%;
+    --accent: 170 60% 45%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 30 20% 90%;
-    --input: 30 20% 90%;
-    --ring: 21 90% 48%;
+    --border: 220 15% 90%;
+    --input: 220 15% 90%;
+    --ring: 270 60% 55%;
 
     --radius: 0.75rem;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 21 90% 48%;
+    --sidebar-primary: 270 60% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 30 80% 95%;
-    --sidebar-accent-foreground: 21 90% 30%;
-    --sidebar-border: 30 20% 90%;
-    --sidebar-ring: 21 90% 48%;
+    --sidebar-accent: 270 40% 95%;
+    --sidebar-accent-foreground: 270 50% 35%;
+    --sidebar-border: 220 15% 90%;
+    --sidebar-ring: 270 60% 55%;
 
     --success: 142 70% 45%;
     --success-foreground: 0 0% 100%;
@@ -52,42 +52,42 @@
   }
 
   .dark {
-    --background: 0 0% 7%;
-    --foreground: 30 20% 94%;
+    --background: 230 20% 7%;
+    --foreground: 220 20% 94%;
 
-    --card: 0 0% 10%;
-    --card-foreground: 30 20% 94%;
+    --card: 230 20% 10%;
+    --card-foreground: 220 20% 94%;
 
-    --popover: 0 0% 10%;
-    --popover-foreground: 30 20% 94%;
+    --popover: 230 20% 10%;
+    --popover-foreground: 220 20% 94%;
 
-    --primary: 21 90% 52%;
+    --primary: 270 60% 60%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 21 40% 18%;
-    --secondary-foreground: 30 80% 90%;
+    --secondary: 270 30% 18%;
+    --secondary-foreground: 270 40% 90%;
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 30 10% 60%;
+    --muted: 230 15% 15%;
+    --muted-foreground: 220 10% 60%;
 
-    --accent: 21 40% 18%;
-    --accent-foreground: 30 80% 90%;
+    --accent: 170 60% 40%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 18%;
-    --input: 0 0% 18%;
-    --ring: 21 90% 52%;
+    --border: 230 15% 18%;
+    --input: 230 15% 18%;
+    --ring: 270 60% 60%;
 
-    --sidebar-background: 0 0% 8%;
-    --sidebar-foreground: 30 20% 90%;
-    --sidebar-primary: 21 90% 52%;
+    --sidebar-background: 230 20% 8%;
+    --sidebar-foreground: 220 15% 90%;
+    --sidebar-primary: 270 60% 60%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 21 40% 15%;
-    --sidebar-accent-foreground: 30 80% 90%;
-    --sidebar-border: 0 0% 18%;
-    --sidebar-ring: 21 90% 52%;
+    --sidebar-accent: 270 30% 15%;
+    --sidebar-accent-foreground: 270 40% 90%;
+    --sidebar-border: 230 15% 18%;
+    --sidebar-ring: 270 60% 60%;
   }
 }
 
@@ -103,13 +103,16 @@
 
 @layer utilities {
   .gradient-primary {
-    background: linear-gradient(135deg, hsl(21, 90%, 48%), hsl(25, 95%, 53%));
+    background: linear-gradient(135deg, hsl(270, 60%, 55%), hsl(200, 70%, 50%), hsl(170, 60%, 45%));
   }
   .gradient-warm {
-    background: linear-gradient(180deg, hsl(30, 50%, 97%) 0%, hsl(0, 0%, 100%) 50%);
+    background: linear-gradient(180deg, hsl(270, 30%, 96%) 0%, hsl(0, 0%, 100%) 50%);
+  }
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(270, 60%, 55%) 0%, hsl(200, 70%, 50%) 50%, hsl(170, 60%, 45%) 100%);
   }
   .text-gradient-primary {
-    background: linear-gradient(135deg, hsl(21, 90%, 48%), hsl(25, 95%, 53%));
+    background: linear-gradient(135deg, hsl(270, 60%, 55%), hsl(200, 70%, 50%), hsl(170, 60%, 45%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
+import logo from "@/assets/logo.jpg";
 
 type UserRole = "admin" | "shop" | "rider" | "customer";
 
@@ -22,7 +23,6 @@ const AuthPage = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Placeholder — will connect to backend later
     toast({ title: isSignup ? "Account created!" : "Welcome back!", description: "Redirecting to dashboard..." });
     navigate(`/dashboard/${role}`);
   };
@@ -31,12 +31,14 @@ const AuthPage = () => {
     <div className="min-h-screen gradient-warm flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-bold text-primary">🏘️ NeighborDrop</h1>
-          <p className="text-muted-foreground mt-2">{isSignup ? "Create your account" : "Welcome back"}</p>
+          <div className="flex items-center justify-center gap-2 mb-2">
+            <img src={logo} alt="NeighborDrop" className="h-10 w-10 rounded-lg object-cover" />
+            <h1 className="text-2xl font-bold text-foreground">NeighborDrop</h1>
+          </div>
+          <p className="text-muted-foreground">{isSignup ? "Create your account" : "Welcome back"}</p>
         </div>
 
         <div className="bg-card rounded-2xl shadow-lg border p-8">
-          {/* Tabs */}
           <div className="flex rounded-lg bg-muted p-1 mb-6">
             <button
               onClick={() => setIsSignup(false)}
