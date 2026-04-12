@@ -11,29 +11,29 @@ const Footer = () => (
         </div>
         <div>
           <h4 className="font-semibold mb-3">Product</h4>
-          <ul className="space-y-2 text-sm opacity-70">
-            <li><a href="#features" className="hover:opacity-100 transition">Features</a></li>
-            <li><a href="#pricing" className="hover:opacity-100 transition">Pricing</a></li>
-            <li><a href="#how-it-works" className="hover:opacity-100 transition">How it Works</a></li>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><a href="#features" className="hover:text-foreground transition">Features</a></li>
+            <li><a href="#pricing" className="hover:text-foreground transition">Pricing</a></li>
+            <li><a href="#how-it-works" className="hover:text-foreground transition">How it Works</a></li>
           </ul>
         </div>
         <div>
           <h4 className="font-semibold mb-3">Company</h4>
-          <ul className="space-y-2 text-sm opacity-70">
-            <li><a href="#" className="hover:opacity-100 transition">About</a></li>
-            <li><a href="#" className="hover:opacity-100 transition">Blog</a></li>
-            <li><a href="#" className="hover:opacity-100 transition">Careers</a></li>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><a href="#" className="hover:text-foreground transition">About</a></li>
+            <li><a href="#" className="hover:text-foreground transition">Blog</a></li>
+            <li><a href="#" className="hover:text-foreground transition">Careers</a></li>
           </ul>
         </div>
         <div>
           <h4 className="font-semibold mb-3">Legal</h4>
-          <ul className="space-y-2 text-sm opacity-70">
-            <li><a href="#" className="hover:opacity-100 transition">Privacy</a></li>
-            <li><a href="#" className="hover:opacity-100 transition">Terms</a></li>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><a href="#" className="hover:text-foreground transition">Privacy</a></li>
+            <li><a href="#" className="hover:text-foreground transition">Terms</a></li>
           </ul>
         </div>
       </div>
-      <div className="mt-12 pt-8 border-t border-background/20 text-center text-sm opacity-60">
+      <div className="mt-12 pt-8 border-t border-foreground/10 text-center text-sm text-muted-foreground">
         © {new Date().getFullYear()} NeighborDrop. All rights reserved.
       </div>
     </div>
