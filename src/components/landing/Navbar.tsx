@@ -2,17 +2,18 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logo from "@/assets/logo.jpg";
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <nav className="flex items-center justify-between px-6 lg:px-8 py-5 max-w-7xl mx-auto">
-      <Link to="/" className="text-2xl font-bold text-primary">
-        🏘️ NeighborDrop
+    <nav className="flex items-center justify-between px-6 lg:px-8 py-4 max-w-7xl mx-auto">
+      <Link to="/" className="flex items-center gap-2">
+        <img src={logo} alt="NeighborDrop" className="h-9 w-9 rounded-lg object-cover" />
+        <span className="text-xl font-bold text-foreground">NeighborDrop</span>
       </Link>
 
-      {/* Desktop */}
       <div className="hidden md:flex items-center gap-6">
         <a href="#features" className="text-sm font-medium text-muted-foreground hover:text-foreground transition">Features</a>
         <a href="#how-it-works" className="text-sm font-medium text-muted-foreground hover:text-foreground transition">How it Works</a>
@@ -25,7 +26,6 @@ const Navbar = () => {
         </Link>
       </div>
 
-      {/* Mobile toggle */}
       <button className="md:hidden" onClick={() => setMobileOpen(!mobileOpen)}>
         {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
       </button>
