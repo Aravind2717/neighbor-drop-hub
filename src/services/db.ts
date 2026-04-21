@@ -16,8 +16,7 @@ export interface QueryOptions {
 const applyOptions = (q: any, opts: QueryOptions = {}) => {
   if (opts.filters) {
     for (const f of opts.filters) {
-      // @ts-expect-error dynamic operator
-      q = q[f.op](f.column, f.value);
+      q = (q as any)[f.op](f.column, f.value);
     }
   }
   if (opts.orderBy) q = q.order(opts.orderBy.column, { ascending: opts.orderBy.ascending ?? true });
