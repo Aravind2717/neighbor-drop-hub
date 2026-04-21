@@ -5,11 +5,11 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/hooks/useAuth";
 import ProtectedRoute from "@/components/ProtectedRoute";
-import Index from "./pages/Index.tsx";
-import AuthPage from "./pages/AuthPage.tsx";
-import Dashboard from "./pages/Dashboard.tsx";
-import AdminCrudPage from "./pages/AdminCrudPage.tsx";
-import NotFound from "./pages/NotFound.tsx";
+import Index from "@/pages/Index";
+import AuthPage from "@/pages/AuthPage";
+import Dashboard from "@/pages/Dashboard";
+import AdminCrudPage from "@/pages/AdminCrudPage";
+import NotFound from "@/pages/NotFound";
 
 const queryClient = new QueryClient();
 
